@@ -9,6 +9,10 @@
 [![Chrome Skills Ready](https://img.shields.io/badge/Google%20Chrome-chrome%3A%2F%2Fskills-4285F4?logo=googlechrome&logoColor=white)](https://github.com/jyj117/fine-print-radar/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
+<p align="center">
+  <img src="./assets/demo-preview.png" alt="Fine-Print Radar — Before vs. After Anti-Trap Comparison" width="100%" />
+</p>
+
 ---
 
 ## Why Fine-Print Radar?
