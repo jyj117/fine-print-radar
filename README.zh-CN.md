@@ -4,6 +4,10 @@
 
 [**English Documentation**](./README.md) | [**简体中文**](./README.zh-CN.md) | [**⬇️ 一键下载 Chrome 导入包 (`fine-print-radar.zip`)**](https://github.com/jyj117/fine-print-radar/releases/latest/download/fine-print-radar.zip)
 
+<p align="center">
+  <img src="./assets/demo-preview.png" alt="Fine-Print Radar 防坑前后对比效果" width="100%" />
+</p>
+
 ---
 
 ## 为什么需要这款 Chrome Skill？
