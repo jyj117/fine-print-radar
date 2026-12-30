@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 <p align="center">
-  <img src="./assets/demo-preview.png" alt="Fine-Print Radar — Before vs. After Anti-Trap Comparison" width="100%" />
+  <img src="./assets/demo-preview-en.png" alt="Fine-Print Radar — Before vs. After Anti-Trap Comparison" width="100%" />
 </p>
 
 ---
